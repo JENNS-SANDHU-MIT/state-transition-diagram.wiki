@@ -1,2 +1,1 @@
-Welcome to the state-transition-diagram wiki!
-## # ![](http[https://www.lucidchart.com/invitations/accept/bac604e0-9eb3-4586-9a99-a3b084fd5996](https://www.lucidchart.com/invitations/accept/bac604e0-9eb3-4586-9a99-a3b084fd5996)s://www.lucidchart.com/invitations/accept/bac604e0****-9eb3-4586-9a99-a3b084fd5996)
+https://www.lucidchart.com/publicSegments/view/8a1daf98-d48d-4a07-ba80-1fbb32071c13/image.jpeg
